@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SugCar Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 860px; margin: 40px auto; padding: 0 20px; font: 16px/1.6 -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    h1, h2 { line-height: 1.25; }
+    code { background: rgba(127,127,127,.14); padding: 1px 4px; border-radius: 4px; }
+    .muted { opacity: .75; }
+  </style>
+</head>
+<body>
+<h1>SugCar Privacy Policy</h1>
+<p class="muted">Effective date: 2026-02-27</p>
+
+<h2>1. Overview</h2>
+<p>SugCar is a secondary glucose data visualization utility. Our "Privacy-First" architecture ensures that your sensitive health data remains under your control.</p>
+
+<h2>2. Data We Process (Pass-Through Model)</h2>
+<p>SugCar acts as a visualization layer for data retrieved from your provided Nightscout or Gluroo URL. <strong>We do not own or operate servers that store your glucose history.</strong></p>
+<ul>
+  <li><strong>Authentication:</strong> Your API Secret/Token is stored locally on your device (e.g., iOS Keychain) and is used only to authenticate requests to your data provider.</li>
+  <li><strong>Glucose Data:</strong> Readings are fetched directly from your provider to your device. This data is kept in volatile memory for display and is not uploaded to SugCar or any third-party analytics.</li>
+</ul>
+
+<h2>3. Data Sharing and Selling</h2>
+<p><strong>SugCar does not sell, rent, or monetize your health data.</strong> We do not integrate with advertising networks or data brokers. Your data is never used for "tracking" as defined by Apple’s App Tracking Transparency (ATT) guidelines.</p>
+
+<h2>4. Security Measures</h2>
+<ul>
+  <li><strong>Encryption:</strong> All data in transit is handled via HTTPS (TLS 1.3+).</li>
+  <li><strong>Local Security:</strong> Sensitive credentials are protected by platform-level encryption (Secure Enclave).</li>
+</ul>
+
+<h2>5. Children’s Privacy</h2>
+<p>SugCar does not knowingly collect personal information from children under 13. Use by minors should be supervised by a parent or legal guardian in accordance with the primary CGM provider's terms.</p>
+
+<h2>6. Data Retention</h2>
+<p>Logging out or deleting the SugCar app immediately destroys all locally cached glucose data and credentials. We maintain no "backup" of your health history.</p>
+
+<h2>7. Contact</h2>
+<p>For privacy inquiries: <code>privacy@sugcar.app</code></p>
+</body>
+</html>
